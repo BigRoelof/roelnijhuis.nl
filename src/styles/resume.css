@@ -241,6 +241,8 @@
   grid-area: footer;
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: flex-start;
   gap: 0 18px;
   margin-top: 16px;
   font-size: 0.9375rem;
